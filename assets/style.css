@@ -1,0 +1,768 @@
+
+/* =====================================
+   TASKMATE - MAIN STYLESHEET
+===================================== */
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f1eb;
+    color: #40372f;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+    flex: 1;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #72563e;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: #514438;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #a47a52;
+}
+
+.nav-button {
+    display: inline-block;
+    background: #806044;
+    color: white !important;
+    padding: 12px 20px;
+    border-radius: 10px;
+}
+
+.nav-button:hover {
+    background: #654a34;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.nav-logout {
+    border: 0;
+    background: none;
+    color: #514438;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.nav-logout:hover {
+    color: #a47a52;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.btn {
+    display: inline-block;
+    padding: 13px 23px;
+    border-radius: 11px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    text-align: center;
+}
+
+.primary {
+    background: #806044;
+    color: white;
+}
+
+.primary:hover {
+    background: #654a34;
+}
+
+.secondary {
+    border: 1px solid #806044;
+    color: #806044;
+    background: transparent;
+}
+
+/* =====================================
+   HOME PAGE
+===================================== */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+    min-height: 500px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #9b7958;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+    color: #72563e;
+}
+
+.hero p {
+    color: #81766c;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-card {
+    width: 330px;
+    padding: 35px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(80, 60, 40, 0.10);
+}
+
+.hero-card h3 {
+    color: #92775c;
+    margin-bottom: 20px;
+}
+
+.hero-card p {
+    margin-top: 12px;
+}
+
+.progress {
+    height: 9px;
+    background: #e8dfd5;
+    border-radius: 20px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 65%;
+    height: 100%;
+    background: #987451;
+}
+
+/* =====================================
+   AUTH PAGES
+===================================== */
+
+.auth-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 15px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.90);
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(80, 60, 40, 0.10);
+}
+
+.auth-card h1 {
+    text-align: center;
+    color: #72563e;
+    margin-bottom: 12px;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: #81766c;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.auth-card label,
+.form-card label {
+    display: block;
+    margin: 16px 0 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.auth-card input,
+.form-card input,
+.form-card select,
+.form-card textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ded5ca;
+    border-radius: 10px;
+    background: #faf8f5;
+    color: #40372f;
+}
+
+.auth-card input:focus,
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+    outline: 2px solid #a98a6b;
+}
+
+.auth-submit {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #806044;
+    color: white;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+.auth-submit:hover {
+    background: #654a34;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+.auth-footer a {
+    color: #806044;
+    font-weight: bold;
+}
+
+/* =====================================
+   PAGE HEADINGS
+===================================== */
+
+.page-heading {
+    margin-bottom: 30px;
+}
+
+.page-heading h1 {
+    color: #72563e;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #81766c;
+    line-height: 1.6;
+}
+
+/* =====================================
+   CARDS
+===================================== */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.90);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(80, 60, 40, 0.07);
+}
+
+.card h3 {
+    color: #806044;
+    margin-bottom: 12px;
+}
+
+.stat-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: #72563e;
+}
+
+.stat-label {
+    color: #81766c;
+    font-size: 14px;
+}
+
+/* =====================================
+   FORMS
+===================================== */
+
+.form-card {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(80, 60, 40, 0.07);
+    margin-bottom: 25px;
+}
+
+.form-card textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-card button {
+    margin-top: 20px;
+}
+
+/* =====================================
+   TABLES
+===================================== */
+
+.table-wrapper,
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 18px;
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee7df;
+}
+
+th {
+    color: #806044;
+    background: #f8f4ef;
+}
+
+td {
+    color: #514438;
+}
+
+.badge-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: #eee5d9;
+    color: #72563e;
+    font-size: 12px;
+}
+
+/* =====================================
+   DASHBOARD
+===================================== */
+
+.dashboard {
+    width: 100%;
+    padding: 20px 0 40px;
+}
+
+.dashboard h1 {
+    color: #72563e;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.dashboard > .auth-subtitle {
+    text-align: left;
+    color: #81766c;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* STATISTICS */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    margin: 25px 0 35px;
+}
+
+.stat-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #eee4d9;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(80, 60, 40, 0.07);
+    transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-card h3 {
+    color: #81766c;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    color: #806044;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+/* RECENT TASKS */
+
+.section-card {
+    background: #ffffff;
+    padding: 28px;
+    border: 1px solid #eee4d9;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(80, 60, 40, 0.07);
+    margin-top: 20px;
+    width: 100%;
+}
+
+.section-card h2 {
+    color: #72563e;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+.section-card > p {
+    color: #81766c;
+    margin-bottom: 20px;
+}
+
+.section-card table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.section-card th,
+.section-card td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #eee7df;
+}
+
+.section-card th {
+    color: #806044;
+    background: #f8f4ef;
+    font-size: 14px;
+}
+
+.section-card td {
+    color: #514438;
+    font-size: 14px;
+}
+
+.section-card tr:hover td {
+    background: #fcfaf7;
+}
+
+.dashboard .nav-button {
+    display: inline-block;
+    margin-top: 15px;
+    background: #806044;
+    color: #ffffff;
+    padding: 13px 22px;
+    border-radius: 10px;
+}
+
+.dashboard .nav-button:hover {
+    background: #654a34;
+}
+
+/* =====================================
+   ERROR AND FLASH MESSAGES
+===================================== */
+
+.error-message {
+    background: #fff0ee;
+    border: 1px solid #e8b8b2;
+    color: #a94442;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.error-message p + p {
+    margin-top: 6px;
+}
+
+.flash-message {
+    width: 100%;
+    margin: 0 auto 25px;
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #e8f5e9;
+    color: #256029;
+    border: 1px solid #b7dfba;
+}
+
+.flash-message.error {
+    background: #fff0ee;
+    color: #a94442;
+    border-color: #e8b8b2;
+}
+
+.flash-message.success {
+    background: #e8f5e9;
+    color: #256029;
+    border-color: #b7dfba;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    color: #94877a;
+    font-size: 13px;
+    background: rgba(255, 255, 255, 0.45);
+    margin-top: auto;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 18px 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+        border: none;
+        background: none;
+        color: #72563e;
+        font-size: 25px;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding-top: 20px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 0;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-card {
+        padding: 25px;
+    }
+
+    .dashboard {
+        padding: 15px 0 30px;
+    }
+
+    .dashboard h1 {
+        font-size: 27px;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .stat-card {
+        padding: 22px;
+    }
+
+    .section-card {
+        padding: 18px;
+        overflow-x: auto;
+    }
+
+    .table-wrapper,
+    .table-responsive {
+        padding: 10px;
+    }
+
+    .flash-message {
+        width: 100%;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+}
+
+/* =====================================
+   TASKMATE - FINAL POLISH
+===================================== */
+
+/* Dashboard Statistics */
+
+.dashboard-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+/* Buttons */
+
+.btn {
+    transition: background 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.secondary:hover {
+    background: #806044;
+    color: white;
+}
+
+/* Form Focus */
+
+.auth-card input:focus,
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+    border-color: #a98a6b;
+    outline: 2px solid rgba(169, 138, 107, 0.2);
+}
+
+/* Better Table Responsiveness */
+
+.table-responsive {
+    scrollbar-width: thin;
+    scrollbar-color: #b49a7d #f5f1eb;
+}
+
+/* Keyboard Accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #a98a6b;
+    outline-offset: 3px;
+}
+
+/* Mobile Buttons */
+
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .stat-card p {
+        font-size: 30px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+}
